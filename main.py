@@ -14,6 +14,7 @@ ENTRY = (
 
 assert len(ENTRY) <= 120, len(ENTRY)
 assert ENTRY.count(".") == 1, ENTRY
+assert ENTRY == ENTRY.strip() and "\n" not in ENTRY
 
 
 def main() -> None:
@@ -26,3 +27,4 @@ if __name__ == "__main__":
     main()
 # The pillow testifies like a courtroom witness.
 # Drooling detail keeps the alibi funny and specific.
+# Revised: single-line guard added, entry text unchanged.
